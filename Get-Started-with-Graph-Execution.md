@@ -5,7 +5,9 @@ This dictionary contains several keys. The probabilities key holds a list of thr
 The class_ids key holds a one-element array that identifies the most probable species.
  
  'class_ids': array([2])
+
  class_id = pred_dict['class_ids'][0]
+
  probability = pred_dict['probabilities'][class_id]
 
  ==== what's graph different from eager in coding details ?
