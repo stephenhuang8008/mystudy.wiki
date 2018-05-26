@@ -8,5 +8,5 @@ The class_ids key holds a one-element array that identifies the most probable sp
  class_id = pred_dict['class_ids'][0]
  probability = pred_dict['probabilities'][class_id]
 
-what's graph different from eager in coding details ?
+ ==== what's graph different from eager in coding details ?
 
