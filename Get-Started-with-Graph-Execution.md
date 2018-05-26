@@ -22,3 +22,11 @@ The class_ids key holds a one-element array that identifies the most probable sp
 
  ==== what's graph different from eager in coding details ?
 
+import tensorflow.contrib.eager as tfe
+
+tf.enable_eager_execution()
+
+model = tf.keras.Sequential
+
+Basically, everywhere is different? a quick glimpse of code tells.
+
